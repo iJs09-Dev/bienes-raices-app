@@ -165,7 +165,7 @@ export async function uploadImage(
 
 // Obtener todas las propiedades.
 export async function getProperties(): Promise<Propiedad[]> {
-  const result = await apiRequest<Propiedad[]>("/properties");
+  const result = await apiRequest<Propiedad[]>("/properties/index.php");
 
   if (!result.data) {
     throw new Error("La API no devolvió las propiedades.");
@@ -230,7 +230,7 @@ export async function deleteProperty(id: number): Promise<void> {
 
 // Obtener todas las publicaciones.
 export async function getBlogs(): Promise<BlogPropiedad[]> {
-  const result = await apiRequest<BlogPropiedad[]>("/blog");
+  const result = await apiRequest<BlogPropiedad[]>("/blog/index.php");
 
   if (!result.data) {
     throw new Error("La API no devolvió las publicaciones.");
@@ -308,7 +308,7 @@ export async function createContactMessage(data: {
 
 // Obtener todos los mensajes.
 export async function getContacts(): Promise<ContactMessage[]> {
-  const result = await apiRequest<ContactMessage[]>("/contact", {
+  const result = await apiRequest<ContactMessage[]>("/contact/index.php", {
     credentials: "include",
   });
 
