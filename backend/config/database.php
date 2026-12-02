@@ -20,7 +20,9 @@ $config = require $configFile;
 
 try {
     $pdo = new PDO(
-        "mysql:host={$config['host']};dbname={$config['dbname']};charset=utf8mb4",
+        (file_exists('/run/mysqld/mysqld.sock') && $config['username'] === 'www-data'
+            ? "mysql:unix_socket=/run/mysqld/mysqld.sock;dbname={$config['dbname']};charset=utf8mb4"
+            : "mysql:host={$config['host']};dbname={$config['dbname']};charset=utf8mb4"),
         $config["username"],
         $config["password"],
         [
