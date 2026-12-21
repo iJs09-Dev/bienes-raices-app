@@ -5,7 +5,7 @@ la visualización y administración de propiedades.
 
 ## 🚀 Demostración
 
-[Visitar aplicación][(URL-DE-TU-PROYECTO)](https://bienes-raices-demo-two.vercel.app/)
+[Visitar aplicación][(https://bienes-raices-demo-two.vercel.app/)]
 
 ## 🛠️ Tecnologías utilizadas
 
